@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
-  "update_available": false,
-  "patch_url": "",
-  "sha256": "",
-  "signature": "",
-  "size": 0
+  "version": "1.0.2",
+  "update_available": true,
+  "patch_url": "https://github.com/walidelghalmi313-boop/kingdoms-of-legends-updates/releases/download/v1.0.2/update_1.0.2.pck",
+  "sha256": "98fb3ed0f36f936aea75e450155960a1c2b539bf84bca8cb292082945f4d63dd",
+  "signature": "pzqns1xaRHMuZkOkd3CU9GO/jVQLqNzxSD2g4/uHKWWOo3gb6sBLMKzrwmUWoFfPLzdNgXbfQC53CmOo1jIZNiVtOCBS/UJknOASJh2ML/ADpDImOk1JfKS3KUYAIHeLpuNJZpWg4zwre7ZkX1J7KsU9mz9o17cLzdkCt8LdqHPpN3pTOXhAMMOOfbMPG1jaurhvJTwxvKmENE5mqwo4p5dEnToJH1M+fQTde6fJqnhe9q/rMpP5ywliuEEGSyD/8U9OBdDI+Gdo3PIvKkgmwTBP1gDyqYgSHH5ms6NdZkp1cp1gUbX8Su6sHCNILc7P3iDJgmPmJvuP58f3MOpmcg==",
+  "size": 6172
 }
